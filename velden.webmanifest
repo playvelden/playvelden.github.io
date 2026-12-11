@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Velden",
+  "short_name": "Velden",
+  "description": "Deine Browser-Gaming-Plattform",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0a1b",
+  "theme_color": "#0c0b18",
+  "icons": [
+    {
+      "src": "velden-app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "velden-app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
